@@ -1,9 +1,9 @@
-// Real assets pulled from the current victoryfantasyleague.com site (guaranteed to load).
+// Brand assets, served locally from /public (fully self-contained).
 export const ASSETS = {
-  logo: 'https://victoryfantasyleague.com/_assets/media/6c1f3d00c9b1a65e1030b62b9fa54afc.png', // shield + helmet crest (transparent)
-  banner: 'https://victoryfantasyleague.com/_assets/media/8bd24d6d8097076fffa47e06bb71af7a.jpg', // crest on cinematic red
-  team: 'https://victoryfantasyleague.com/_assets/media/680a44c5bdd24feaaa8e6e74b8c870cf.png', // managers group photo (people in top band)
-  field: 'https://victoryfantasyleague.com/_assets/media/caca57479c5f5727aa46d98c527a5fa2.jpg', // football scrum on grass
+  logo: '/crest.png', // shield + helmet crest (transparent)
+  banner: '/banner.jpg', // crest on cinematic red
+  team: '/managers.png', // managers group photo (people in top band)
+  field: '/field.jpg', // football scrum on grass
 }
 
 export const NAV_LINKS = [
